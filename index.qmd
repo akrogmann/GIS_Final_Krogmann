@@ -1,0 +1,208 @@
+---
+title: "Thesis Proposal Power Analysis, Site Mapping, and Ambient Water Quality Mapping"
+author: 
+  - Adam Krogmann
+date: today
+format: 
+  html:
+    theme: yeti
+    toc: true
+    number-sections: true
+    code-fold: true
+execute:
+  warning: false
+#bibliography: references.bib
+editor: visual
+---
+
+------------------------------------------------------------------------
+
+This document has been created to show the step-by-step pathing taken to develop the final necessary stages of my thesis proposal.
+
+-   Power Analysis
+    -   Relevent Code
+    -   Graph of Quantity of Sites
+-   Site Maps
+    -   Mapped Points for Each Island for Data Collection
+-   Historical Water Quality Data
+    -   Mapped Average Values of Five Metrics
+        -   Dissolved Oxygen, Temperature, Salinity, Total Suspended Solids, and pH
+-   Site Specific Dissolved Oxygen
+    -   Mapped Average and Standard Deviation of values of Dissolved Oxygen around previously identified site groupings
+
+## Power Analysis
+
+Goal of calculating an accurate power analysis to determine the number of sites to visit for each island.
+
+### Code and Explanations
+
+```{r}
+
+library(unmarked)
+set.seed(123)
+
+n_visits <- 2
+# Fix: Correct double-tilde formula syntax (~ detection ~ occupancy)
+design_formula <- ~ 1 ~ do
+
+# Define effect sizes (log-odds scale)
+ef <- list(
+  state = c("(Intercept)" = -2.197, "do" = 0.675), 
+  det   = c("(Intercept)" = 2.197)
+)
+
+# Scenarios to test
+site_scenarios <- c(20, 40, 60, 80, 100)
+power_results  <- numeric(length(site_scenarios))
+
+# Step 2: Loop through scenarios efficiently
+for(i in seq_along(site_scenarios)) {
+  n_sites <- site_scenarios[i]
+  # Generate dummy frame with simulated site covariate (Dissolved Oxygen)
+  umf <- unmarkedFrameOccu(
+    y = matrix(0, nrow = n_sites, ncol = n_visits),
+    siteCovs = data.frame(do = rnorm(n_sites, mean = 5, sd = 1.5))
+  )
+  # Run power analysis (Increase nsim to 100+ for final publication)
+  pa <- powerAnalysis(umf, model = occu, formula = design_formula, effects = ef, nsim = 200)
+  pa_sum <- summary(pa)
+  # Extract power for the "do" covariate
+  power_results[i] <- pa_sum[pa_sum$Parameter == "do", "Power"]
+}
+
+```
+
+How are we getting the numbers we need for this analysis? - We are using dissolved oxygen (DO) as the baseline variable to model this analysis
+
+-   n_visits
+    -   How many times we are visiting each site
+        -   We will visit each site twice (n = 2)
+-   state (Intercept, -2.197)
+    -   The log odds probability that at 0 mg/L dissolved oxygen, there is a 10% probability that oysters exist.
+        -   This is because oysters prefer DO conditions of greater than 4 mg/L
+-   state (do, 0.675)
+    -   for every one dissolved oxygen unit increase, the odds of oyster occupation probability increases by almost double (1.96).
+        -   This is because oysters prefer higher quanitites of DO
+-   state (Intercept, 2.197)
+    -   During a single visit, there is a 90% chance detecting that species, if it exists
+        -   This is a high value because oysters are sessile, however murky water may slightly lower detection probability
+-   site_scenarios
+    -   Testing how many sites should be visited (20, 40, etc...)
+-   siteCovs (mean = 5, sd = 1.5)
+    -   This is running a simulation that the mean DO will have a mean of 5 mg/L and a standard deviation of 1.5 mg/L
+-   nsim (200)
+    -   Number of simulations
+        -   200 simulations should give us a viable, consistent graph
+
+```{r}
+#| echo: false
+
+# Step 3: Plot the Power Curve
+plot(site_scenarios, power_results, type = "b", pch = 19, col = "darkblue",
+     xlab = "Number of Sites", ylab = "Statistical Power", 
+     main = "Oyster Study Power Curve", ylim = c(0, 1))
+
+# Add 80% power target threshold
+abline(h = 0.80, col = "red", lty = 2)
+
+```
+
+-   The horizontal line at 0.8 displays the benchmark we aim for to achieve for a power analysis
+    -   Although 80 sites show above 0.8, 100 sites show even greater statistical power with only a small increase of 20 extra locations
+    -   Additionally, across different variations of R, 100 sites consistently displayed greater than or equal to the 0.8 threshold, while 80 sites sometimes fell below the 0.8 threshold
+
+### Takeaway Point
+
+These observations lend support to a final site count of 100 for each island, with each site being visited twice (n = 2)
+
+## Site Maps
+
+Goal of randomly assigning 100 points to coastal mangrove habitats on each island.
+
+::: panel-tabset
+### St. Thomas
+
+Graph 1
+
+Figure 1: 100 randomly assigned points to coastal mangrove habitats (\<2m from the ocean) on St. Thomas
+
+### St. John
+
+Graph 2
+
+Figure 2: 100 randomly assigned points to coastal mangrove habitats (\<2m from the ocean) on St. John
+
+### St. Croix
+
+Graph 3
+
+Figure 3: 100 randomly assigned points to coastal mangrove habitats (\<2m from the ocean) on St. Croix
+:::
+
+## Historical Water Quality Data
+
+Goal to map out quarterly historical water quality taken across the U.S. Virgin Islands from January 1, 2020 through November 3, 2026.
+
+:::::: panel-tabset
+### St. Thomas
+
+::: panel-tabset
+#### Dissolved Oxygen
+
+#### Temperature
+
+#### Salinity
+
+#### Total Suspended Solids
+
+#### pH
+:::
+
+### St. John
+
+::: panel-tabset
+#### Dissolved Oxygen
+
+#### Temperature
+
+#### Salinity
+
+#### Total Suspended Solids
+
+#### pH
+:::
+
+### St. Croix
+
+::: panel-tabset
+#### Dissolved Oxygen
+
+#### Temperature
+
+#### Salinity
+
+#### Total Suspended Solids
+
+#### pH
+:::
+::::::
+
+## Site Specific Dissolved Oxygen
+
+Goal to look at locations where I will be sampling, and get more detailed dissolved oxygen data. Adding standard deviation to the averages of DO. Data remails the same from section three.
+
+:::: panel-tabset
+### St. Thomas
+
+::: panel-tabset
+#### St. Thomas East End Reserve
+
+#### Brewers Bay
+
+#### Mandahl
+:::
+
+### St. John
+
+### St. Croix
+::::
