@@ -122,7 +122,7 @@ Goal of randomly assigning 100 points to coastal mangrove habitats on each islan
 ::: panel-tabset
 ### St. Thomas
 
-Graph 1 test
+Graph 1
 
 Figure 1: 100 randomly assigned points to coastal mangrove habitats (\<2m from the ocean) on St. Thomas
 
