@@ -122,19 +122,19 @@ Goal of randomly assigning 100 points to coastal mangrove habitats on each islan
 ::: panel-tabset
 ### St. Thomas
 
-Graph 1 
+![](images/STT_Sampling_Locations.png)
 
 Figure 1: 100 randomly assigned points to coastal mangrove habitats (\<2m from the ocean) on St. Thomas
 
 ### St. John
 
-Graph 2
+![](images/STJ_Sampling_Locations.png)
 
 Figure 2: 100 randomly assigned points to coastal mangrove habitats (\<2m from the ocean) on St. John
 
 ### St. Croix
 
-Graph 3
+![](images/STX_Sampling_Locations.png)
 
 Figure 3: 100 randomly assigned points to coastal mangrove habitats (\<2m from the ocean) on St. Croix
 :::
@@ -149,13 +149,23 @@ Goal to map out quarterly historical water quality taken across the U.S. Virgin 
 ::: panel-tabset
 #### Dissolved Oxygen
 
+![](images/STT_DO.png)
+
 #### Temperature
+
+![](images/STT_Temp.png)
 
 #### Salinity
 
+![](images/STT_Salinity.png)
+
 #### Total Suspended Solids
 
+![](images/STT_TSS.png)
+
 #### pH
+
+![](images/STT_pH.png)
 :::
 
 ### St. John
@@ -163,13 +173,23 @@ Goal to map out quarterly historical water quality taken across the U.S. Virgin 
 ::: panel-tabset
 #### Dissolved Oxygen
 
+![](images/STJ_DO.png)
+
 #### Temperature
+
+![](images/STJ_TEMP.png)
 
 #### Salinity
 
+![](images/STJ_Salinity.png)
+
 #### Total Suspended Solids
 
+![](images/STJ_TSS.png)
+
 #### pH
+
+![](images/STJ_pH.png)
 :::
 
 ### St. Croix
@@ -177,19 +197,29 @@ Goal to map out quarterly historical water quality taken across the U.S. Virgin 
 ::: panel-tabset
 #### Dissolved Oxygen
 
+![](images/STX_DO.png)
+
 #### Temperature
+
+![](images/STX_TEMP.png)
 
 #### Salinity
 
+![](images/STX_SAL.png)
+
 #### Total Suspended Solids
 
+![](images/STX_TSS.png)
+
 #### pH
+
+![](images/STX_pH.png)
 :::
 ::::::
 
 ## Site Specific Dissolved Oxygen
 
-Goal to look at locations where I will be sampling, and get more detailed dissolved oxygen data. Adding standard deviation to the averages of DO. Data remails the same from section three.
+Goal to look at locations where I will be sampling, and get more detailed dissolved oxygen data. Adding standard deviation to the averages of DO. Data remains the same from section three.
 
 :::: panel-tabset
 ### St. Thomas
