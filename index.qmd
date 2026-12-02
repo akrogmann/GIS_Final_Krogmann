@@ -11,7 +11,7 @@ format:
     code-fold: true
 execute:
   warning: false
-#bibliography: references.bib
+bibliography: references.bib
 editor: visual
 ---
 
@@ -149,23 +149,23 @@ Goal to map out quarterly historical water quality taken across the U.S. Virgin 
 ::: panel-tabset
 #### Dissolved Oxygen
 
-![](images/STT_DO.png)
+![](images/STT_DO.png) Figure 4: Average dissolved oxygen (mg/L) across St. Thomas (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### Temperature
 
-![](images/STT_Temp.png)
+![](images/STT_Temp.png) Figure 5: Average temperature (degrees Celsius) across St. Thomas (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### Salinity
 
-![](images/STT_Salinity.png)
+![](images/STT_Salinity.png) Figure 6: Average Salinity (ppt) across St. Thomas (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### Total Suspended Solids
 
-![](images/STT_TSS.png)
+![](images/STT_TSS.png) Figure 7: Average total suspended solids (mg/L) across St. Thomas (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### pH
 
-![](images/STT_pH.png)
+![](images/STT_pH.png) Figure 8: Average pH across St. Thomas (yellow dots). Green dots represent the randomly assigned sample locations.
 :::
 
 ### St. John
@@ -173,23 +173,23 @@ Goal to map out quarterly historical water quality taken across the U.S. Virgin 
 ::: panel-tabset
 #### Dissolved Oxygen
 
-![](images/STJ_DO.png)
+![](images/STJ_DO.png) Figure 9: Average dissolved oxygen (mg/L) across St. John (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### Temperature
 
-![](images/STJ_TEMP.png)
+![](images/STJ_TEMP.png) Figure 10: Average temperature (degrees Celsius) across St. John (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### Salinity
 
-![](images/STJ_Salinity.png)
+![](images/STJ_Salinity.png) Figure 11: Average salinity (ppt) across St. John (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### Total Suspended Solids
 
-![](images/STJ_TSS.png)
+![](images/STJ_TSS.png) Figure 12: Average total suspended solids (mg/L) across St. John (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### pH
 
-![](images/STJ_pH.png)
+![](images/STJ_pH.png) Figure 13: Average pH across St. John (yellow dots). Green dots represent the randomly assigned sample locations.
 :::
 
 ### St. Croix
@@ -197,42 +197,86 @@ Goal to map out quarterly historical water quality taken across the U.S. Virgin 
 ::: panel-tabset
 #### Dissolved Oxygen
 
-![](images/STX_DO.png)
+![](images/STX_DO.png) Figure 14: Average dissolved oxygen (mg/L) across St. John (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### Temperature
 
-![](images/STX_TEMP.png)
+![](images/STX_TEMP.png) Figure 15: Average temperature (degrees Celsius) across St. John (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### Salinity
 
-![](images/STX_SAL.png)
+![](images/STX_SAL.png) Figure 16: Average salinity (ppt) across St. John (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### Total Suspended Solids
 
-![](images/STX_TSS.png)
+![](images/STX_TSS.png) Figure 17: Average total suspended solids (mg/L) across St. John (yellow dots). Green dots represent the randomly assigned sample locations.
 
 #### pH
 
-![](images/STX_pH.png)
+![](images/STX_pH.png) Figure 18: Average pH across St. John (yellow dots). Green dots represent the randomly assigned sample locations.
 :::
 ::::::
 
 ## Site Specific Dissolved Oxygen
 
-Goal to look at locations where I will be sampling, and get more detailed dissolved oxygen data. Adding standard deviation to the averages of DO. Data remains the same from section three.
+Goal to look at locations where I will be sampling, and get more detailed dissolved oxygen data. Adding standard deviation to the averages of DO. Average dissolved oxygen data remains the same from section three.
 
-:::: panel-tabset
+:::::: panel-tabset
 ### St. Thomas
 
 ::: panel-tabset
 #### St. Thomas East End Reserve
 
+![](images/STEERSTT.png) Figure 19: Average dissolved oxygen (yellow) and standard deviation (blue) at St. Thomas East End Reserve. Green dots represent the randomly assigned sample locations.
+
 #### Brewers Bay
 
+![](images/BrewersSTT.png) Figure 20: Average dissolved oxygen (yellow) and standard deviation (blue) at Brewers Bay, St. Thomas. Green dots represent the randomly assigned sample locations.
+
 #### Mandahl
+
+![](images/MandahlSTT.png) Figure 21: Average dissolved oxygen (yellow) and standard deviation (blue) at Mandahl Bay, St. Thomas. Green dots represent the randomly assigned sample locations.
 :::
 
 ### St. John
 
+::: panel-tabset
+#### Northern Side
+
+![](images/NorthSTJ.png) Figure 22: Average dissolved oxygen (yellow) and standard deviation (blue) on the north side of St. John. Green dots represent the randomly assigned sample locations.
+
+#### Southeastern Side
+
+![](images/SoutheastSTJ.png) Figure 23: Average dissolved oxygen (yellow) and standard deviation (blue) on the southeastern side of St. John. Green dots represent the randomly assigned sample locations.
+
+#### Southwestern Side
+
+![](images/SouthSTJ.png) Figure 24: Average dissolved oxygen (yellow) and standard deviation (blue) on the southwestern side of St. John. Green dots represent the randomly assigned sample locations.
+
+#### Hurricane Hole
+
+![](images/HHSTJ.png) Figure 25: Average dissolved oxygen (yellow) and standard deviation (blue) around Hurricane Hole, St. John. Green dots represent the randomly assigned sample locations.
+:::
+
 ### St. Croix
-::::
+
+::: panel-tabset
+#### Krauss Lagoon
+
+![](images/SouthSTX.png) Figure 26: Average dissolved oxygen (yellow) and standard deviation (blue) around Krauss Lagoon, St. Croix. Green dots represent the randomly assigned sample locations.
+
+#### Altona Bay
+
+![](images/AltonaSTX.png) Figure 27: Average dissolved oxygen (yellow) and standard deviation (blue) around Altona Lagoon, St. Croix. Green dots represent the randomly assigned sample locations.
+
+#### Salt River
+
+![](images/SARISTX.png) Figure 28: Average dissolved oxygen (yellow) and standard deviation (blue) around Salt River, St. Croix. Green dots represent the randomly assigned sample locations.
+:::
+::::::
+
+### References
+
+[@environmentalprotectionagency2013]
+
+[@fiske2011]

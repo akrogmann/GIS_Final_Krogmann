@@ -57,7 +57,27 @@ div.sourceCode
 @media screen {
 pre > code.sourceCode > span > a:first-child::before { text-decoration: underline; }
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+  margin-bottom: 0em;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="index_files/libs/clipboard/clipboard.min.js"></script>
@@ -91,7 +111,10 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
   </ul></li>
   <li><a href="#site-maps" id="toc-site-maps" class="nav-link" data-scroll-target="#site-maps"><span class="header-section-number">2</span> Site Maps</a></li>
   <li><a href="#historical-water-quality-data" id="toc-historical-water-quality-data" class="nav-link" data-scroll-target="#historical-water-quality-data"><span class="header-section-number">3</span> Historical Water Quality Data</a></li>
-  <li><a href="#site-specific-dissolved-oxygen" id="toc-site-specific-dissolved-oxygen" class="nav-link" data-scroll-target="#site-specific-dissolved-oxygen"><span class="header-section-number">4</span> Site Specific Dissolved Oxygen</a></li>
+  <li><a href="#site-specific-dissolved-oxygen" id="toc-site-specific-dissolved-oxygen" class="nav-link" data-scroll-target="#site-specific-dissolved-oxygen"><span class="header-section-number">4</span> Site Specific Dissolved Oxygen</a>
+  <ul class="collapse">
+  <li><a href="#references" id="toc-references" class="nav-link" data-scroll-target="#references"><span class="header-section-number">4.1</span> References</a></li>
+  </ul></li>
   </ul>
 </nav>
 </div>
@@ -293,19 +316,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-2-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-1" role="tab" aria-controls="tabset-2-1" aria-selected="true" href="">Dissolved Oxygen</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-2" role="tab" aria-controls="tabset-2-2" aria-selected="false" href="">Temperature</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-3" role="tab" aria-controls="tabset-2-3" aria-selected="false" href="">Salinity</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-4" role="tab" aria-controls="tabset-2-4" aria-selected="false" href="">Total Suspended Solids</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-2-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-2-5" role="tab" aria-controls="tabset-2-5" aria-selected="false" href="">pH</a></li></ul>
 <div class="tab-content">
 <div id="tabset-2-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-2-1-tab">
-<p><img src="images/STT_DO.png" class="img-fluid"></p>
+<p><img src="images/STT_DO.png" class="img-fluid"> Figure 4: Average dissolved oxygen (mg/L) across St.&nbsp;Thomas (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-2-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-2-tab">
-<p><img src="images/STT_Temp.png" class="img-fluid"></p>
+<p><img src="images/STT_Temp.png" class="img-fluid"> Figure 5: Average temperature (degrees Celsius) across St.&nbsp;Thomas (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-2-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-3-tab">
-<p><img src="images/STT_Salinity.png" class="img-fluid"></p>
+<p><img src="images/STT_Salinity.png" class="img-fluid"> Figure 6: Average Salinity (ppt) across St.&nbsp;Thomas (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-2-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-4-tab">
-<p><img src="images/STT_TSS.png" class="img-fluid"></p>
+<p><img src="images/STT_TSS.png" class="img-fluid"> Figure 7: Average total suspended solids (mg/L) across St.&nbsp;Thomas (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-2-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-2-5-tab">
-<p><img src="images/STT_pH.png" class="img-fluid"></p>
+<p><img src="images/STT_pH.png" class="img-fluid"> Figure 8: Average pH across St.&nbsp;Thomas (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 </div>
 </div>
@@ -315,19 +338,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-3-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-1" role="tab" aria-controls="tabset-3-1" aria-selected="true" href="">Dissolved Oxygen</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-2" role="tab" aria-controls="tabset-3-2" aria-selected="false" href="">Temperature</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-3" role="tab" aria-controls="tabset-3-3" aria-selected="false" href="">Salinity</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-4" role="tab" aria-controls="tabset-3-4" aria-selected="false" href="">Total Suspended Solids</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-3-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-3-5" role="tab" aria-controls="tabset-3-5" aria-selected="false" href="">pH</a></li></ul>
 <div class="tab-content">
 <div id="tabset-3-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-3-1-tab">
-<p><img src="images/STJ_DO.png" class="img-fluid"></p>
+<p><img src="images/STJ_DO.png" class="img-fluid"> Figure 9: Average dissolved oxygen (mg/L) across St.&nbsp;John (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-3-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-2-tab">
-<p><img src="images/STJ_TEMP.png" class="img-fluid"></p>
+<p><img src="images/STJ_TEMP.png" class="img-fluid"> Figure 10: Average temperature (degrees Celsius) across St.&nbsp;John (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-3-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-3-tab">
-<p><img src="images/STJ_Salinity.png" class="img-fluid"></p>
+<p><img src="images/STJ_Salinity.png" class="img-fluid"> Figure 11: Average salinity (ppt) across St.&nbsp;John (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-3-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-4-tab">
-<p><img src="images/STJ_TSS.png" class="img-fluid"></p>
+<p><img src="images/STJ_TSS.png" class="img-fluid"> Figure 12: Average total suspended solids (mg/L) across St.&nbsp;John (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-3-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-3-5-tab">
-<p><img src="images/STJ_pH.png" class="img-fluid"></p>
+<p><img src="images/STJ_pH.png" class="img-fluid"> Figure 13: Average pH across St.&nbsp;John (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 </div>
 </div>
@@ -337,19 +360,19 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-4-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-1" role="tab" aria-controls="tabset-4-1" aria-selected="true" href="">Dissolved Oxygen</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-2" role="tab" aria-controls="tabset-4-2" aria-selected="false" href="">Temperature</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-3" role="tab" aria-controls="tabset-4-3" aria-selected="false" href="">Salinity</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-4" role="tab" aria-controls="tabset-4-4" aria-selected="false" href="">Total Suspended Solids</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-4-5-tab" data-bs-toggle="tab" data-bs-target="#tabset-4-5" role="tab" aria-controls="tabset-4-5" aria-selected="false" href="">pH</a></li></ul>
 <div class="tab-content">
 <div id="tabset-4-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-4-1-tab">
-<p><img src="images/STX_DO.png" class="img-fluid"></p>
+<p><img src="images/STX_DO.png" class="img-fluid"> Figure 14: Average dissolved oxygen (mg/L) across St.&nbsp;John (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-4-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-2-tab">
-<p><img src="images/STX_TEMP.png" class="img-fluid"></p>
+<p><img src="images/STX_TEMP.png" class="img-fluid"> Figure 15: Average temperature (degrees Celsius) across St.&nbsp;John (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-4-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-3-tab">
-<p><img src="images/STX_SAL.png" class="img-fluid"></p>
+<p><img src="images/STX_SAL.png" class="img-fluid"> Figure 16: Average salinity (ppt) across St.&nbsp;John (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-4-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-4-tab">
-<p><img src="images/STX_TSS.png" class="img-fluid"></p>
+<p><img src="images/STX_TSS.png" class="img-fluid"> Figure 17: Average total suspended solids (mg/L) across St.&nbsp;John (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-4-5" class="tab-pane" role="tabpanel" aria-labelledby="tabset-4-5-tab">
-<p><img src="images/STX_pH.png" class="img-fluid"></p>
+<p><img src="images/STX_pH.png" class="img-fluid"> Figure 18: Average pH across St.&nbsp;John (yellow dots). Green dots represent the randomly assigned sample locations.</p>
 </div>
 </div>
 </div>
@@ -359,37 +382,75 @@ pre > code.sourceCode > span > a:first-child::before { text-decoration: underlin
 </section>
 <section id="site-specific-dissolved-oxygen" class="level2" data-number="4">
 <h2 data-number="4" class="anchored" data-anchor-id="site-specific-dissolved-oxygen"><span class="header-section-number">4</span> Site Specific Dissolved Oxygen</h2>
-<p>Goal to look at locations where I will be sampling, and get more detailed dissolved oxygen data. Adding standard deviation to the averages of DO. Data remains the same from section three.</p>
+<p>Goal to look at locations where I will be sampling, and get more detailed dissolved oxygen data. Adding standard deviation to the averages of DO. Average dissolved oxygen data remains the same from section three.</p>
 <div class="tabset-margin-container"></div><div class="panel-tabset">
-<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-7-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-1" role="tab" aria-controls="tabset-7-1" aria-selected="true" href="">St.&nbsp;Thomas</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-2" role="tab" aria-controls="tabset-7-2" aria-selected="false" href="">St.&nbsp;John</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-3" role="tab" aria-controls="tabset-7-3" aria-selected="false" href="">St.&nbsp;Croix</a></li></ul>
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-9-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-1" role="tab" aria-controls="tabset-9-1" aria-selected="true" href="">St.&nbsp;Thomas</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-2" role="tab" aria-controls="tabset-9-2" aria-selected="false" href="">St.&nbsp;John</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-9-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-9-3" role="tab" aria-controls="tabset-9-3" aria-selected="false" href="">St.&nbsp;Croix</a></li></ul>
 <div class="tab-content">
-<div id="tabset-7-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-7-1-tab">
+<div id="tabset-9-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-9-1-tab">
 <div class="tabset-margin-container"></div><div class="panel-tabset">
 <ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-6-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-1" role="tab" aria-controls="tabset-6-1" aria-selected="true" href="">St.&nbsp;Thomas East End Reserve</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-6-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-2" role="tab" aria-controls="tabset-6-2" aria-selected="false" href="">Brewers Bay</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-6-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-6-3" role="tab" aria-controls="tabset-6-3" aria-selected="false" href="">Mandahl</a></li></ul>
 <div class="tab-content">
 <div id="tabset-6-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-6-1-tab">
-
+<p><img src="images/STEERSTT.png" class="img-fluid"> Figure 19: Average dissolved oxygen (yellow) and standard deviation (blue) at St.&nbsp;Thomas East End Reserve. Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-6-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-2-tab">
-
+<p><img src="images/BrewersSTT.png" class="img-fluid"> Figure 20: Average dissolved oxygen (yellow) and standard deviation (blue) at Brewers Bay, St.&nbsp;Thomas. Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-6-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-6-3-tab">
-
+<p><img src="images/MandahlSTT.png" class="img-fluid"> Figure 21: Average dissolved oxygen (yellow) and standard deviation (blue) at Mandahl Bay, St.&nbsp;Thomas. Green dots represent the randomly assigned sample locations.</p>
 </div>
 </div>
 </div>
+</div>
+<div id="tabset-9-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-2-tab">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-7-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-1" role="tab" aria-controls="tabset-7-1" aria-selected="true" href="">Northern Side</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-2" role="tab" aria-controls="tabset-7-2" aria-selected="false" href="">Southeastern Side</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-3" role="tab" aria-controls="tabset-7-3" aria-selected="false" href="">Southwestern Side</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-7-4-tab" data-bs-toggle="tab" data-bs-target="#tabset-7-4" role="tab" aria-controls="tabset-7-4" aria-selected="false" href="">Hurricane Hole</a></li></ul>
+<div class="tab-content">
+<div id="tabset-7-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-7-1-tab">
+<p><img src="images/NorthSTJ.png" class="img-fluid"> Figure 22: Average dissolved oxygen (yellow) and standard deviation (blue) on the north side of St.&nbsp;John. Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-7-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-2-tab">
-
+<p><img src="images/SoutheastSTJ.png" class="img-fluid"> Figure 23: Average dissolved oxygen (yellow) and standard deviation (blue) on the southeastern side of St.&nbsp;John. Green dots represent the randomly assigned sample locations.</p>
 </div>
 <div id="tabset-7-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-3-tab">
+<p><img src="images/SouthSTJ.png" class="img-fluid"> Figure 24: Average dissolved oxygen (yellow) and standard deviation (blue) on the southwestern side of St.&nbsp;John. Green dots represent the randomly assigned sample locations.</p>
+</div>
+<div id="tabset-7-4" class="tab-pane" role="tabpanel" aria-labelledby="tabset-7-4-tab">
+<p><img src="images/HHSTJ.png" class="img-fluid"> Figure 25: Average dissolved oxygen (yellow) and standard deviation (blue) around Hurricane Hole, St.&nbsp;John. Green dots represent the randomly assigned sample locations.</p>
+</div>
+</div>
+</div>
+</div>
+<div id="tabset-9-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-9-3-tab">
+<div class="tabset-margin-container"></div><div class="panel-tabset">
+<ul class="nav nav-tabs" role="tablist"><li class="nav-item" role="presentation"><a class="nav-link active" id="tabset-8-1-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-1" role="tab" aria-controls="tabset-8-1" aria-selected="true" href="">Krauss Lagoon</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-8-2-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-2" role="tab" aria-controls="tabset-8-2" aria-selected="false" href="">Altona Bay</a></li><li class="nav-item" role="presentation"><a class="nav-link" id="tabset-8-3-tab" data-bs-toggle="tab" data-bs-target="#tabset-8-3" role="tab" aria-controls="tabset-8-3" aria-selected="false" href="">Salt River</a></li></ul>
+<div class="tab-content">
+<div id="tabset-8-1" class="tab-pane active" role="tabpanel" aria-labelledby="tabset-8-1-tab">
+<p><img src="images/SouthSTX.png" class="img-fluid"> Figure 26: Average dissolved oxygen (yellow) and standard deviation (blue) around Krauss Lagoon, St.&nbsp;Croix. Green dots represent the randomly assigned sample locations.</p>
+</div>
+<div id="tabset-8-2" class="tab-pane" role="tabpanel" aria-labelledby="tabset-8-2-tab">
+<p><img src="images/AltonaSTX.png" class="img-fluid"> Figure 27: Average dissolved oxygen (yellow) and standard deviation (blue) around Altona Lagoon, St.&nbsp;Croix. Green dots represent the randomly assigned sample locations.</p>
+</div>
+<div id="tabset-8-3" class="tab-pane" role="tabpanel" aria-labelledby="tabset-8-3-tab">
+<p><img src="images/SARISTX.png" class="img-fluid"> Figure 28: Average dissolved oxygen (yellow) and standard deviation (blue) around Salt River, St.&nbsp;Croix. Green dots represent the randomly assigned sample locations.</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<section id="references" class="level3" data-number="4.1">
+<h3 data-number="4.1" class="anchored" data-anchor-id="references"><span class="header-section-number">4.1</span> References</h3>
+<p><span class="citation" data-cites="environmentalprotectionagency2013">(<a href="#ref-environmentalprotectionagency2013" role="doc-biblioref">Environmental Protection Agency and United States Geological Survey 2013</a>)</span></p>
 
-</div>
-</div>
-</div>
+</section>
 </section>
 
-</main>
+<div id="quarto-appendix" class="default"><section class="quarto-appendix-contents" role="doc-bibliography" id="quarto-bibliography"><h2 class="anchored quarto-appendix-heading">References</h2><div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-environmentalprotectionagency2013" class="csl-entry" role="listitem">
+Environmental Protection Agency, and United States Geological Survey. 2013. <span>“Water Quality Portal.”</span> U.S. Geological Survey. <a href="https://doi.org/10.5066/P9QRKUVJ">https://doi.org/10.5066/P9QRKUVJ</a>.
+</div>
+</div></section></div></main>
 <!-- /main column -->
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
